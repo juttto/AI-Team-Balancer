@@ -1,0 +1,62 @@
+{
+  "team_name": "Alpha Squad",
+  "sprint_capacity_hours_per_person": 40,
+  "members": [
+    {
+      "id": 1,
+      "name": "Олексій Коваль",
+      "skills": ["React", "TypeScript", "Next.js"],
+      "logged_hours_this_week": 48,
+      "status": "overloaded",
+      "current_tasks": [
+        { "task_name": "Рефакторинг Auth модуля", "estimated_hours_left": 12 },
+        { "task_name": "Інтеграція Stripe API", "estimated_hours_left": 8 },
+        { "task_name": "Code review для PR #47", "estimated_hours_left": 3 }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Марія Шевченко",
+      "skills": ["Node.js", "PostgreSQL", "REST API"],
+      "logged_hours_this_week": 37,
+      "status": "optimal",
+      "current_tasks": [
+        { "task_name": "Оптимізація запитів до БД", "estimated_hours_left": 6 },
+        { "task_name": "Написання документації API", "estimated_hours_left": 4 }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Дмитро Бондаренко",
+      "skills": ["DevOps", "Docker", "Kubernetes", "CI/CD"],
+      "logged_hours_this_week": 52,
+      "status": "overloaded",
+      "current_tasks": [
+        { "task_name": "Налаштування production pipeline", "estimated_hours_left": 16 },
+        { "task_name": "Міграція на Kubernetes", "estimated_hours_left": 20 },
+        { "task_name": "Моніторинг та алерти", "estimated_hours_left": 5 }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Аня Мельник",
+      "skills": ["Python", "Machine Learning", "Data Analysis"],
+      "logged_hours_this_week": 34,
+      "status": "optimal",
+      "current_tasks": [
+        { "task_name": "Навчання моделі класифікації", "estimated_hours_left": 10 },
+        { "task_name": "Аналіз метрик продукту", "estimated_hours_left": 7 }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Сашко Петренко",
+      "skills": ["UI/UX Design", "Figma", "CSS Animation"],
+      "logged_hours_this_week": 12,
+      "status": "bench",
+      "current_tasks": [
+        { "task_name": "Оновлення дизайн-системи", "estimated_hours_left": 5 }
+      ]
+    }
+  ]
+}
